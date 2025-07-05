@@ -1,0 +1,19 @@
+# Example configuration for puf-sched
+
+[oauth2]
+client_id = "your-client-id"
+client_secret = "your-client-secret"
+token_url = "https://your-pufferpanel.example.com/oauth2/token"
+scopes = ["server.stop", "server.start"]
+
+[[jobs]]
+name = "daily-stop"
+schedule = "*-*-* 05:00:00"                                                          # Daily at 5 AM
+url = "https://your-pufferpanel.example.com/proxy/daemon/server/your-server-id/stop"
+method = "POST"
+
+[[jobs]]
+name = "daily-start"
+schedule = "*-*-* 05:01:00"                                                           # Daily at 5:01 AM
+url = "https://your-pufferpanel.example.com/proxy/daemon/server/your-server-id/start"
+method = "POST"

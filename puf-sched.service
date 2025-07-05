@@ -1,0 +1,15 @@
+[Unit]
+Description=PufferPanel Scheduler
+After=network.target
+
+[Service]
+Type=simple
+User=puf-sched
+Group=puf-sched
+WorkingDirectory=/opt/puf-sched
+ExecStart=/opt/puf-sched/puf-sched -config /etc/puf-sched/config.toml
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

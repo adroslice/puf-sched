@@ -1,0 +1,6 @@
+github.com/BurntSushi/toml v1.5.0 h1:W5quZX/G/csjUnuI8SUYlsHs9M38FC7znL0lIO+DvMg=
+github.com/BurntSushi/toml v1.5.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
+github.com/synthesio/zcalendar v1.0.3 h1:HELMWq8ly5T/eeDh2wtiUFNLJxsnao8idRseP4INhW8=
+github.com/synthesio/zcalendar v1.0.3/go.mod h1:fD72J4kqkaRRKCBmy8ifIGXCF1lff61YMnw/sBtT7iM=
+golang.org/x/oauth2 v0.30.0 h1:dnDm7JmhM45NNpd8FDDeLhK6FwqbOf4MLCM9zb1BOHI=
+golang.org/x/oauth2 v0.30.0/go.mod h1:B++QgG3ZKulg6sRPGD/mqlHQs5rB3Ml9erfeDY7xKlU=
